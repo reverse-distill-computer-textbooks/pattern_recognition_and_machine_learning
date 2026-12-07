@@ -1,0 +1,97 @@
+[
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Introduction",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Probability Distributions",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Linear Models for Regression",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Linear Models for Classification",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Neural Networks",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Kernel Methods",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Sparse Kernel Machines",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Graphical Models",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Mixture Models and EM",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Approximate Inference",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Sampling Methods",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Continuous Latent Variables",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Sequential Data",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · Combining Models",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/a.md",
+    "title": "A · Data Sets",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/b.md",
+    "title": "B · Probability Distributions",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/c.md",
+    "title": "C · Properties of Matrices",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/d.md",
+    "title": "D · Calculus of Variations",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/e.md",
+    "title": "E · Lagrange Multipliers",
+    "part": "Appendices"
+  }
+]
